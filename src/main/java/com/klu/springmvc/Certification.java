@@ -5,7 +5,7 @@ import java.time.LocalDate;
 
 @Component
 public class Certification {
-    private int id = 101;
+    private int id = 200;
     private String name = "Java Basics";
     private LocalDate dateOfCompletion = LocalDate.of(2025, 12, 31);
 
